@@ -35,7 +35,7 @@ npm install
 
 > **Note:** The app currently accepts the key entered in-browser (saved to localStorage), for local dev — just enter the key in the UI.
 
-### 4. Run
+### 3. Run
 
 ```bash
 npm run dev
