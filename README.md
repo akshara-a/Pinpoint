@@ -20,8 +20,8 @@ Guess the buzzword/concept from up to 5 AI-generated clues. Fewer clues = higher
 ### 1. Clone & install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/pinpoint.git
-cd linkedin-pinpoint
+git clone https://github.com/akshara-a/Pinpoint.git
+cd Pinpoint
 npm install
 ```
 
